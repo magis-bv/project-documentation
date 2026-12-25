@@ -65,7 +65,7 @@
 
 This Functional Requirements Specification (FRS) defines the functional and non-functional requirements of the Digital Publishing Platform.
 
-It translates the business objectives and requirements established in the [Business Requirements Document (BRD)] (./Business_Requirements_Document.md) into detailed system capabilities and expected behaviour.
+It translates the business objectives and requirements established in the [Business Requirements Document (BRD)](./Business_Requirements_Document.md) into detailed system capabilities and expected behaviour.
 
 The FRS will serve as a reference for:
 
