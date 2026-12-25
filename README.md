@@ -118,17 +118,21 @@ The project uses three GitHub repositories:
 
 A central GitHub Project, **Digital Publishing Platform**, is used to manage tasks across all three workstreams.
 
+
+
 ## 7. Key Project Documents
 
 | Document | Purpose | Status |
 |---|---|---|
-| README.md | Overall project overview | Current |
-| Business Requirements Document (BRD) | Business needs and requirements | v0.3 – Draft |
-| Functional Requirements Specification (FRS) | Detailed system requirements | v0.1 – Working Draft |
+| [Business Requirements Document (BRD)](./Business_Requirements_Document.md) | Business needs and requirements | v0.3 – Draft |
+| [Functional Requirements Specification (FRS)](./Functional_Requirements_Specification.md) | Detailed system requirements | v0.1 – Working Draft |
 | Solution Architecture | Technical architecture and design | Planned |
 | UX/UI Specification | User experience and interface design | Planned |
 | Test Strategy | Testing approach and coverage | Planned |
 | Deployment and Operations Plan | Deployment and operational procedures | Planned |
+
+Refer to the individual documents for detailed requirements, decisions and specifications.
+
 
 Refer to the individual documents for detailed requirements, decisions and specifications.
 
