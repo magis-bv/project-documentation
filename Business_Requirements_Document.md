@@ -2,11 +2,9 @@
 
 # Business Requirements Document (BRD)
 
-**Project:** Digital Publishing Platform
-**Document version:** 0.2 – Revised Draft
-**Status:** Draft for discussion and validation
-**Business owner:** CEO
-**Project owner:** CTO
+**Project:** Digital Publishing Platform\
+**Document version:** 0.2 – Revised Draft\
+**Status:** Draft for discussion and validation\
 **Date:** 25 December 2026
 
 ---
@@ -164,7 +162,9 @@ These exclusions should be revisited if business priorities change.
 | Printing partners      | Produce physical paperback and hardbound publications, where external printing services are used. |
 | Customers / Readers    | Discover, purchase, access, read and annotate digital books and purchase physical editions.       |
 | CTO / Technical team   | Design, develop, maintain and operate the platform.                                               |
-
+| CFO / Finance	         | Review business requirements from a financial and commercial perspective, provide recommendations and remain informed of relevant project decisions. 
+     |
+ 
 User access and permissions must reflect these different responsibilities.
 
 ## 6. Business Processes
@@ -329,8 +329,13 @@ It must be reviewed with the CEO and relevant management stakeholders before bei
 
 | Role                 | Name            | Approval |
 | -------------------- | --------------- | -------- |
-| CEO / Business Owner | To be confirmed | Pending  |
-| CTO / Project Owner  | To be confirmed | Pending  |
+| CEO                  | Oliver          | Pending  |
+| CTO                  | Joseph          | Pending  |
+
+### 11.1 Review and consultation
+| Role                 | Name            | Involvement |
+| -------------------- | --------------- | -------- |
+| CFO                  | Ellard          | To be consulted and kept informed; may provide recommendations and feedback  |
 
 ---
 
