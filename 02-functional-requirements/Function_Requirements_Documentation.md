@@ -14,9 +14,8 @@
 1. [Introduction](#1-introduction)
    - [1.1 Purpose](#11-purpose)
    - [1.2 Scope](#12-scope)
-   - [1.3 Objectives](#13-objectives)
-   - [1.4 Relationship to the BRD](#14-relationship-to-the-brd)
-   - [1.5 Intended Audience](#15-intended-audience)
+   - [1.3 Relationship to the BRD](#14-relationship-to-the-brd)
+   - [1.4 Intended Audience](#15-intended-audience)
    - [1.6 Requirement Documentation Conventions](#16-requirement-documentation-conventions)
 
 2. [System Overview](#2-system-overview)
@@ -75,55 +74,37 @@ The FRS will serve as a reference for:
 - System testing and acceptance.
 - Future maintenance and enhancements.
 
+
+This FRS covers the functional and non-functional requirements for the development of the company's digital publishing platform and supporting services.
+
 ### 1.2 Scope
 
-The FRS covers the functional requirements for the integrated digital publishing platform, including:
+The scope is organised into the following areas:
 
-1. Corporate website and company information.
-2. Digital book catalogue and discovery.
-3. Author manuscript submission.
-4. Company-initiated book production.
-5. Book administration and management.
-6. Digital book preparation, conversion and generation.
-7. Editorial review and approval workflows.
-8. Digital book publication and distribution.
-9. Paperback and hardbound book production.
-10. Customer accounts and purchasing.
-11. Browser-based digital book reading.
-12. Customer annotations and highlights.
-13. User administration and access permissions.
-14. Notifications and reporting.
-15. External system integrations.
+1. **Company Website:** Public-facing website presenting the company, its publishing activities, books, authors, and related information.
+2. **Publishing Platform:** Internal tools enabling authors and authorised company members to upload manuscripts and manage the book production process.
+3. **Digital Book Generation:** Processing of submitted Word and PDF manuscripts into branded digital books using the company's defined publishing standards.
+4. **Digital Book Reader:** Customer-facing application for accessing and reading published digital books.
+5. **Customer Features:** Customer account functionality and reading-related features, including annotations.
+6. **Administration:** Administrative capabilities for managing users, books, content, and platform operations.
+7. **Infrastructure and Integration:** Technical services and integrations supporting the platform.
 
-The specification will also identify relevant non-functional requirements, dependencies, assumptions and outstanding decisions.
+The FRS will distinguish between requirements for the initial release and capabilities intended for subsequent releases.
 
-The detailed implementation scope and release priorities will be established as the requirements are refined.
+## 1.3 Relationship to Other Project Documents
 
-### 1.3 Objectives
+This document forms part of the overall project documentation and should be read in conjunction with the following:
 
-The objectives of this specification are to:
+| Document | Purpose |
+|---|---|
+| Business Requirements Document (BRD) | Defines the business objectives, needs, and high-level requirements. |
+| Project Roadmap | Defines the planned project phases, milestones, and target dates. |
+| Solution Architecture | Describes the technical architecture and design decisions. |
+| Project Plan | Defines project activities, responsibilities, dependencies, and timelines. |
 
-- Define what the platform must do to support the company's publishing operations.
-- Translate business requirements into clear and testable system requirements.
-- Establish consistent workflows for author-submitted and company-initiated publications.
-- Define the interactions between authors, company personnel and customers.
-- Ensure that digital and physical book production follow the company's presentation and quality standards.
-- Provide a foundation for system architecture, development planning and testing.
-- Maintain traceability between business requirements and system functionality.
+The FRS provides the functional detail needed to translate the business requirements into an implementable solution.
 
-### 1.4 Relationship to the BRD
-
-The FRS is derived from the [Business Requirements Document (BRD)](../01-business-requirements/Business_Requirements_Document.md).
-
-The BRD defines the business needs, objectives and scope of the publishing operation. The FRS specifies the system functionality required to fulfil those needs.
-
-Each functional requirement should reference one or more related BRD requirement IDs wherever applicable.
-
-Changes to the BRD that affect system functionality must be reflected in the FRS.
-
-As the BRD is currently undergoing management review, this FRS will remain a working draft until the relevant business requirements have been validated.
-
-### 1.5 Intended Audience
+### 1.4 Intended Audience
 
 This document is intended for:
 
@@ -133,15 +114,15 @@ This document is intended for:
 - Editorial and production teams: To validate publishing workflows and operational requirements.
 - Other relevant stakeholders: To understand the expected system capabilities and responsibilities.
 
-### 1.6 Requirement Documentation Conventions
+### 1.5 Requirement Documentation Conventions
 
 Requirements will be documented using unique identifiers and consistent terminology.
 
 | Requirement type | Identifier | Description |
 |---|---|---|
-| Functional Requirement | FR-001 | Describes a capability or behaviour the system must provide. |
-| Non-Functional Requirement | NFR-001 | Defines a quality attribute or operational constraint. |
-| Business Rule | BRL-001 | Defines a business policy or rule the system must enforce. |
+| Functional Requirement | FR-PUB-001 | Describes a capability or behaviour the system must provide. Workstream PUB. |
+| Non-Functional Requirement | NFR-SEC-001 | Defines a quality attribute or operational constraint. Workstream SEC. |
+| Business Rule | BRL-PUB-001 | Defines a business policy or rule the system must enforce. Workstream PUB. |
 
 Each requirement will include, where applicable:
 
