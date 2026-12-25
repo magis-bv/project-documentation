@@ -14,9 +14,9 @@
 1. [Introduction](#1-introduction)
    - [1.1 Purpose](#11-purpose)
    - [1.2 Scope](#12-scope)
-   - [1.3 Relationship to the BRD](#14-relationship-to-the-brd)
-   - [1.4 Intended Audience](#15-intended-audience)
-   - [1.6 Requirement Documentation Conventions](#16-requirement-documentation-conventions)
+   - [1.3 Relationship to Other Project Documents](#13-relationship-to-other-project-documents)
+   - [1.4 Intended Audience](#14-intended-audience)
+   - [1.5 Requirement Documentation Conventions](#15-requirement-documentation-conventions)
 
 2. [System Overview](#2-system-overview)
 
