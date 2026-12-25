@@ -1,4 +1,4 @@
-# Digital Publishing Platform
+# Digital Publishing Platform of MAGIS BV
 
 A digital-first publishing platform that supports the company's publishing activities, from book selection and production to digital publication and physical book editions.
 
