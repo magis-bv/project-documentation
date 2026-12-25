@@ -204,16 +204,16 @@ User access and permissions must reflect these different responsibilities.
 
 ### 6.1 Author-Submitted Publications
 
-1. Author submits a manuscript in a supported format.
-2. Company records the submission and relevant book information.
-3. Editorial team reviews the manuscript.
-4. Company accepts or rejects the submission.
-5. Accepted manuscript proceeds to book production.
-6. Author or authorised company personnel can review and edit the generated edition.
-7. Company performs final editorial and production checks.
-8. Approved digital content is prepared for publication.
-9. Where a physical edition is planned, print-ready files are generated.
-10. Digital and physical editions are released according to the company's publishing plan.
+- [ ] 1. Author submits a manuscript in a supported format.
+- [ ] 2. Company records the submission and relevant book information.
+- [ ] 3. Editorial team reviews the manuscript.
+- [ ] 4. Company accepts or rejects the submission.
+- [ ] 5. Accepted manuscript proceeds to book production.
+- [ ] 6. Author or authorised company personnel can review and edit the generated edition.
+- [ ] 7. Company performs final editorial and production checks.
+- [ ] 8. Approved digital content is prepared for publication.
+- [ ] 9. Where a physical edition is planned, print-ready files are generated.
+- [ ] 10. Digital and physical editions are released according to the company's publishing plan.
 
 ### 6.2 Company-Initiated Publications
 
@@ -249,12 +249,12 @@ User access and permissions must reflect these different responsibilities.
 
 ### 6.5 Customer Reading and Purchasing
 
-1. Customer visits the company website.
-2. Customer browses the publication catalogue.
-3. Customer selects a digital or physical edition.
-4. Customer purchases the selected edition, subject to the confirmed commercial model.
-5. Customer accesses a digital edition through the browser-based reader or receives the physical book.
-6. Digital readers can highlight content and create personal annotations.
+- [ ] 1. Customer visits the company website.
+- [ ] 2. Customer browses the publication catalogue.
+- [ ] 3. Customer selects a digital or physical edition.
+- [ ] 4. Customer purchases the selected edition, subject to the confirmed commercial model.
+- [ ] 5. Customer accesses a digital edition through the browser-based reader or receives the physical book.
+- [ ] 6. Digital readers can highlight content and create personal annotations.
 
 ## 7. Business Requirements
 
@@ -324,20 +324,20 @@ User access and permissions must reflect these different responsibilities.
 
 The following decisions require confirmation by management:
 
-- Confirmed 2027 publishing catalogue.
-- Languages and translations to be published.
-- Supported manuscript and source-material formats.
-- Final digital book format or formats.
-- Detailed editorial and book-selection criteria.
-- Commercial model for the initial release.
-- Publication territories and applicable rights arrangements.
-- Detailed production and editing responsibilities.
-- Paperback dimensions and print specifications.
-- Hardbound dimensions and standard format specifications.
-- Cover design guidelines for both physical formats.
-- Printing approach, quantities and potential printing partners.
-- Pricing and distribution of physical editions.
-- Initial release timeline and available resources.
+- [ ] 1. Confirmed 2027 publishing catalogue.
+- [ ] 2. Languages and translations to be published.
+- [ ] 3. Supported manuscript and source-material formats.
+- [ ] 4. Final digital book format or formats.
+- [ ] 5. Detailed editorial and book-selection criteria.
+- [ ] 6. Commercial model for the initial release.
+- [ ] 7. Publication territories and applicable rights arrangements.
+- [ ] 8. Detailed production and editing responsibilities.
+- [ ] 9. Paperback dimensions and print specifications.
+- [ ] 10. Hardbound dimensions and standard format specifications.
+- [ ] 11. Cover design guidelines for both physical formats.
+- [ ] 12. Printing approach, quantities and potential printing partners.
+- [ ] 13. Pricing and distribution of physical editions.
+- [ ] 14. Initial release timeline and available resources.
 
 ## 10. Future Development Considerations
 
@@ -362,8 +362,8 @@ It must be reviewed with the CEO and relevant management stakeholders before bei
 
 | Role                 | Name            | Approval |
 | -------------------- | --------------- | -------- |
-| CEO                  | Oliver          | Pending  |
 | CTO                  | Joseph          | Pending  |
+| CEO                  | Oliver          | Pending  |
 
 ### 11.1 Review and consultation
 | Role                 | Name            | Involvement |
