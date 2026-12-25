@@ -132,7 +132,3 @@ A central GitHub Project, **Digital Publishing Platform**, is used to manage tas
 | Deployment and Operations Plan | Deployment and operational procedures | Planned |
 
 Refer to the individual documents for detailed requirements, decisions and specifications.
-
-
-Refer to the individual documents for detailed requirements, decisions and specifications.
-
