@@ -10,6 +10,40 @@
 
 ---
 
+
+
+## Table of Contents
+
+1. [Executive Summary](#1-executive-summary)
+2. [Business Overview](#2-business-overview)
+   - [2.1 Business Purpose](#21-business-purpose)
+   - [2.2 Publishing Strategy](#22-publishing-strategy)
+   - [2.3 Publishing Channels](#23-publishing-channels)
+   - [2.4 Publication Formats](#24-publication-formats)
+3. [Business Objectives](#3-business-objectives)
+4. [Business Scope](#4-business-scope)
+   - [4.1 In Scope – Planned Capabilities](#41-in-scope--planned-capabilities)
+   - [4.2 Future Considerations](#42-future-considerations)
+   - [4.3 Out of Scope](#43-out-of-scope)
+5. [Stakeholders and User Groups](#5-stakeholders-and-user-groups)
+6. [Business Processes](#6-business-processes)
+   - [6.1 Author-Submitted Publications](#61-author-submitted-publications)
+   - [6.2 Company-Initiated Publications](#62-company-initiated-publications)
+   - [6.3 Digital Book Production](#63-digital-book-production)
+   - [6.4 Physical Book Production](#64-physical-book-production)
+   - [6.5 Customer Reading and Purchasing](#65-customer-reading-and-purchasing)
+7. [Business Requirements](#7-business-requirements)
+8. [Business Rules](#8-business-rules)
+9. [Assumptions and Constraints](#9-assumptions-and-constraints)
+   - [9.1 Current Assumptions](#91-current-assumptions)
+   - [9.2 Constraints](#92-constraints)
+   - [9.3 Open Decisions](#93-open-decisions)
+10. [Future Development Considerations](#10-future-development-considerations)
+11. [Document Status and Approval](#11-document-status-and-approval)
+    - [11.1 Review and Consultation](#111-review-and-consultation)
+
+
+
 ## 1. Executive Summary
 
 The company intends to establish a digital-first publishing business supported by an integrated digital publishing platform.
