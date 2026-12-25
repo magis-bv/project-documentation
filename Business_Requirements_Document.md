@@ -370,6 +370,11 @@ It must be reviewed with the CEO and relevant management stakeholders before bei
 | -------------------- | --------------- | -------- |
 | CFO                  | Ellard          | To be consulted and kept informed; may provide recommendations and feedback  |
 
+
+### 12. Original Document
+
+The original updated document is maintained in Github:  https://github.com/magis-bv/project-documentation/edit/main/Business_Requirements_Document.md .
+
 ---
 
 **End of document**
