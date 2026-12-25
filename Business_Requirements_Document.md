@@ -3,7 +3,7 @@
 # Business Requirements Document (BRD)
 
 **Project:** Digital Publishing Platform\
-**Document version:** 0.3 – Revised Draft\
+**Document version:** 0.3\
 **Status:** Draft for discussion and validation\
 **Document Owner:** CTO\
 **Date:** 25 December 2026
