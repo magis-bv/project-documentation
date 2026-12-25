@@ -113,7 +113,7 @@ The objectives of this specification are to:
 
 ### 1.4 Relationship to the BRD
 
-The FRS is derived from the [Business Requirements Document (BRD)](../business-requirements/Business_Requirements_Document.md).
+The FRS is derived from the [Business Requirements Document (BRD)](../01-business-requirements/Business_Requirements_Document.md).
 
 The BRD defines the business needs, objectives and scope of the publishing operation. The FRS specifies the system functionality required to fulfil those needs.
 
