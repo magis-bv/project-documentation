@@ -120,9 +120,9 @@ Requirements will be documented using unique identifiers and consistent terminol
 
 | Requirement type | Identifier | Description |
 |---|---|---|
-| Functional Requirement | FR-PUB-001 | Describes a capability or behaviour the system must provide. Workstream PUB. |
-| Non-Functional Requirement | NFR-SEC-001 | Defines a quality attribute or operational constraint. Workstream SEC. |
-| Business Rule | BRL-PUB-001 | Defines a business policy or rule the system must enforce. Workstream PUB. |
+| Functional Requirement | FR-WS1-001 | Describes a capability or behaviour the system must provide. Workstream 1. |
+| Non-Functional Requirement | NFR-WS2-001 | Defines a quality attribute or operational constraint. Workstream 2. |
+| Business Rule | BRL-WS5-001 | Defines a business policy or rule the system must enforce. Workstream 5. |
 
 Each requirement will include, where applicable:
 
