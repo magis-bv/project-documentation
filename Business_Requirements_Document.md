@@ -110,22 +110,22 @@ All publication formats must retain the company's recognisable publishing identi
 ### 4.1 In Scope – Planned Capabilities
 
 The platform and associated publishing operation are expected to include:
-
-1. Corporate website and company information.
-2. Digital book catalogue.
-3. Author manuscript submission.
-4. Company-initiated book production.
-5. Digital book conversion and generation.
-6. Company branding and presentation templates.
-7. Editing of text and figures during book production.
-8. Editorial review and approval.
-9. Book administration and publication management.
-10. Preparation of print-ready paperback editions.
-11. Preparation of print-ready hardbound editions.
-12. Standardised physical book dimensions and design guidelines.
-13. Customer access and individual book purchasing, subject to confirmation of the commercial model.
-14. Browser-based digital book reader.
-15. Personal annotations and highlighting.
+ 
+- [ ] 1. Corporate website and company information .
+- [ ] 2. Digital book catalogue.
+- [ ] 3. Author manuscript submission.
+- [ ] 4. Company-initiated book production.
+- [ ] 5. Digital book conversion and generation.
+- [ ] 6. Company branding and presentation templates.
+- [ ] 7. Editing of text and figures during book production.
+- [ ] 8. Editorial review and approval.
+- [ ] 9. Book administration and publication management.
+- [ ] 10. Preparation of print-ready paperback editions.
+- [ ] 11. Preparation of print-ready hardbound editions.
+- [ ] 12. Standardised physical book dimensions and design guidelines.
+- [ ] 13. Customer access and individual book purchasing, subject to confirmation of the commercial model.
+- [ ] 14. Browser-based digital book reader. 
+- [ ] 15. Personal annotations and highlighting.
 
 The timing and implementation scope of physical book production will be confirmed with management.
 
@@ -139,32 +139,30 @@ The following are not confirmed requirements for the initial release:
 - Additional distribution channels.
 - Advanced editorial and book-production capabilities.
 - Expanded print-on-demand or print distribution services.
+- Audiobook production and distribution.
 
-### 4.3 Out of Scope for Initial Release
 
-The following are not currently planned:
+### 4.3 Out of Scope 
+
+The following are not planned:
 
 - An unrestricted self-publishing marketplace.
 - Independent author publication without company approval.
-- Social reading and collaborative annotations.
-- Audiobook production and distribution.
-
-These exclusions should be revisited if business priorities change.
 
 ## 5. Stakeholders and User Groups
 
-| Stakeholder            | Main responsibilities                                                                             |
+| Stakeholder            | Responsibilities                                                                             |
 | ---------------------- | ------------------------------------------------------------------------------------------------- |
-| CEO / Management       | Define business strategy, publishing principles and commercial direction.                         |
+| CEO / Management       | Define business strategy, publishing principles and commercial direction.                         |  
+| CFO / Finance	     | Review business requirements from a financial and commercial perspective, provide recommendations and remain informed of relevant project decisions.     |
+| CTO / Technical team   | Design, develop, maintain and operate the platform.                                               |
 | Editorial team         | Evaluate manuscripts, select works and approve editorial content.                                 |
-| Authors                | Submit manuscripts and, where authorised, review or edit their digital editions.                  |
 | Company administrators | Manage books, authors, publishing workflows and platform settings.                                |
 | Production team        | Prepare, format, edit and generate digital and print editions.                                    |
+| Authors                | Submit manuscripts and, where authorised, review or edit their digital editions.                  |
 | Printing partners      | Produce physical paperback and hardbound publications, where external printing services are used. |
-| Customers / Readers    | Discover, purchase, access, read and annotate digital books and purchase physical editions.       |
-| CTO / Technical team   | Design, develop, maintain and operate the platform.                                               |
-| CFO / Finance	         | Review business requirements from a financial and commercial perspective, provide recommendations and remain informed of relevant project decisions. 
-     |
+| Customers / Readers    | Discover, purchase, access, read and annotate digital books and purchase physical editions.  
+
  
 User access and permissions must reflect these different responsibilities.
 
