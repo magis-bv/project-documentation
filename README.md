@@ -124,8 +124,8 @@ A central GitHub Project, **Digital Publishing Platform**, is used to manage tas
 
 | Document | Purpose | Status |
 |---|---|---|
-| [Business Requirements Document (BRD)](./Business_Requirements_Document.md) | Business needs and requirements | v0.3 – Draft |
-| [Functional Requirements Specification (FRS)](./Functional_Requirements_Specification.md) | Detailed system requirements | v0.1 – Working Draft |
+| [Business Requirements Document (BRD)](../01-business-requirements/Business_Requirements_Document.md) | Business needs and requirements | v0.3 – Draft |
+| [Functional Requirements Specification (FRS)](.../02-functional-requirements/Functional_Requirements_Specification.md) | Detailed system requirements | v0.1 – Working Draft |
 | Solution Architecture | Technical architecture and design | Planned |
 | UX/UI Specification | User experience and interface design | Planned |
 | Test Strategy | Testing approach and coverage | Planned |
